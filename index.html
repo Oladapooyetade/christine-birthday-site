@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Christine</title>
+    <meta name="description" content="A beautiful birthday celebration for Christine" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-glow glow-three"></div>
+
+    <div class="page-shell">
+      <header class="hero-card">
+        <div class="hero-portrait-wrap">
+          <img class="hero-portrait" src="oyen.jpg" alt="Oyinyen smiling" />
+        </div>
+        <p class="eyebrow">Today is all about you, Christine</p>
+        <h1>Happy Birthday, <span>Christine</span>!</h1>
+        <p class="hero-text">
+          You are the kind of beautiful that makes the whole room feel softer,
+          warmer, and brighter. Today, let the world celebrate your smile,
+          your grace, and the lovely heart you carry.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openWishBtn" type="button">
+            Open your birthday wish
+          </button>
+          <button class="btn btn-secondary" id="confettiBtn" type="button">
+            Make it sparkle ✨
+          </button>
+        </div>
+
+        <div class="sparkle">💖</div>
+      </header>
+
+      <div id="wishContent" class="wish-content hidden" aria-hidden="true">
+        <section class="card-grid">
+          <article class="info-card">
+            <h2>For the sweetest soul</h2>
+            <p>
+              Your kindness, charm, and radiant energy make every day better.
+              May this year bring you more laughter, more love, and more reasons
+              to smile.
+            </p>
+            <ul>
+              <li>Gentle heart</li>
+              <li>Golden smile</li>
+              <li>Pink magic</li>
+            </ul>
+          </article>
+
+          <article class="info-card accent-card">
+            <h2>A little birthday wish</h2>
+            <p>
+              May your day be filled with sweet surprises, warm hugs, delicious
+              treats, and all the joy your heart can hold.
+            </p>
+            <div class="quote">
+              “You are loved, cherished, and celebrated today and always.”
+            </div>
+          </article>
+        </section>
+
+        <section id="message" class="message-card">
+          <h3>From the heart</h3>
+          <p>
+            Onyinyechi Christine Iheanacho, today is your shining moment. Dance through the day, laugh
+            loudly, and let every little celebration remind you how special you are.
+            The world is brighter because you are in it.
+          </p>
+          <div class="tag-row">
+            <span>Pink confetti</span>
+            <span>Sweet wishes</span>
+            <span>Joyful vibes</span>
+            <span>Love everywhere</span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
